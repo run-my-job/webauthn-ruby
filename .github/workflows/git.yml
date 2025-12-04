@@ -11,7 +11,7 @@ jobs:
   # before merging to master, e.g. using `git rebase -i --autosquash master`.
   # See https://github.com/marketplace/actions/block-autosquash-commits
   block-fixup:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
